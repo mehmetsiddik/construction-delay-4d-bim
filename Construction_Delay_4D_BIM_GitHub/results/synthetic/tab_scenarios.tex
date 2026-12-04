@@ -1,0 +1,18 @@
+\begin{table}[h]
+\centering
+\caption{What-if scenarios. Mean change in predicted delay per task (days) relative to the baseline, number of tasks whose predicted delay exceeds their total float, forecast project overrun from network propagation, and share of perturbed feature values clipped to the training range.}
+\label{tab:scenarios}
+\footnotesize
+\begin{tabular}{lrrrrrrr}
+\toprule
+Scenario & $\Delta$Weather & $\Delta$Labour & $\Delta$Material & $\Delta$Design & Delay $>$ float & Overrun (d) & Clipped (\%) \\
+\midrule
+Baseline & +0.00 & +0.00 & +0.00 & +0.00 & 82 & 569 & 0.0 \\
+Heavy rainfall & +1.34 & -0.02 & -0.08 & -0.04 & 82 & 668 & 0.2 \\
+Labour shortage & -0.04 & +2.01 & -0.01 & +0.01 & 83 & 736 & 0.2 \\
+Supply disruption & -0.00 & -0.01 & +2.00 & +0.01 & 82 & 722 & 0.0 \\
+Design instability & -0.01 & +0.01 & +1.02 & +3.31 & 88 & 933 & 0.1 \\
+Combined stress & +1.28 & +2.00 & +2.99 & +3.24 & 101 & 1345 & 0.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

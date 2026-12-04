@@ -1,0 +1,16 @@
+\begin{table}[h]
+\centering
+\caption{Explanation fidelity against the known data-generating process. Top-3 features by mean $|$SHAP$|$ (days); share of total mean $|$SHAP$|$ attributed to the designed driver set; precision of the top-10 features; Spearman correlation between the value of each designed driver and its SHAP value (sign should match the generating equation).}
+\label{tab:shap}
+\footnotesize
+\begin{tabular}{p{1.3cm}p{4.4cm}ccp{4.6cm}}
+\toprule
+Target & Top-3 features (mean $|$SHAP$|$, d) & Share on true drivers (\%) & P@10 & Direction check (Spearman $\rho$) \\
+\midrule
+Weather & task float (0.71), RS\_weather (0.55), rainfall (0.34) & 81 & 0.7 & rainfall: +0.86; task float: -0.95; RS\_weather: +0.94 \\
+Labour & RS\_labour (0.75), task float (0.51), crew availability (0.31) & 79 & 0.7 & task float: -0.97; crew availability: -0.97; RS\_labour: +0.92 \\
+Material & RS\_material (1.13), change order (0.52), mat\_storage\_inadequate (0.15) & 75 & 0.6 & change order: +0.78; RS\_material: +0.98 \\
+Design & change order (0.88), RS\_design (0.74), imp\_design\_errors (0.17) & 76 & 0.7 & change order: +0.78; RS\_design: +0.98 \\
+\bottomrule
+\end{tabular}
+\end{table}

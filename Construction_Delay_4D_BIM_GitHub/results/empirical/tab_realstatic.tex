@@ -1,0 +1,18 @@
+\begin{table}[h]
+\centering
+\caption{DSLIB, ex-ante prediction of activity duration ratios for unseen projects (grouped cross-validation by project, 5 folds $\times$ 3 repeats). $R^2$ and MAE refer to $\log\frac{\text{actual}+1}{\text{planned}+1}$; MAE (days) to the implied delay; AUC to the classification of late activities; $\rho_{\text{within}}$ is the mean within-project Spearman correlation between prediction and outcome. No model differs significantly from the planned-duration baseline in $R^2$ or MAE (corrected resampled $t$-test, Holm-adjusted $p>0.7$).}
+\label{tab:realstatic}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Method & $R^2$ (mean $\pm$ SD) & MAE (log) & MAE (days) & AUC (late) & $\rho_{\text{within}}$ \\
+\midrule
+Planned (no delay) & -0.06 $\pm$ 0.04 & 0.273 & 5.7 & 0.50 & -- \\
+Reference class (mean) & -0.03 $\pm$ 0.05 & 0.338 & 6.2 & 0.50 & -- \\
+Reference class (sector) & -0.04 $\pm$ 0.06 & 0.333 & 6.1 & 0.56 & -- \\
+Ridge & -0.14 $\pm$ 0.34 & 0.376 & 6.3 & 0.57 & 0.11 \\
+RF & -0.32 $\pm$ 1.79 & 0.312 & 8.7 & 0.65 & 0.16 \\
+GBRT & -0.14 $\pm$ 0.86 & 0.313 & 6.2 & 0.61 & 0.14 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,360 @@
+{
+  "data": {
+    "projects": 115,
+    "activities": 7790,
+    "features": 37,
+    "share_late": 0.25186136071887033,
+    "share_on_time": 0.6324775353016688,
+    "share_early": 0.11566110397946085,
+    "median_delta": 0.0,
+    "mean_delta": 3.4463247753530166,
+    "y_mean": 0.12708143689927676,
+    "y_sd": 0.6191790320206785,
+    "category_share": {
+      "structure": 0.258,
+      "other": 0.2389,
+      "site_earthwork": 0.13,
+      "finishing": 0.123,
+      "services_mep": 0.1207,
+      "envelope": 0.0582,
+      "design_approval": 0.0362,
+      "procurement": 0.035
+    },
+    "category_late": {
+      "design_approval": 0.6809,
+      "envelope": 0.2185,
+      "finishing": 0.2255,
+      "other": 0.2386,
+      "procurement": 0.2857,
+      "services_mep": 0.233,
+      "site_earthwork": 0.2764,
+      "structure": 0.2159
+    },
+    "category_y": {
+      "design_approval": 0.5035,
+      "envelope": 0.1153,
+      "finishing": 0.0831,
+      "other": 0.1387,
+      "procurement": 0.2037,
+      "services_mep": 0.1362,
+      "site_earthwork": 0.1247,
+      "structure": 0.0737
+    },
+    "sector_projects": {
+      "civil": 39,
+      "commercial": 10,
+      "industrial": 7,
+      "institutional": 14,
+      "residential": 45
+    },
+    "critical_share": 0.20641848523748396,
+    "late_critical": 0.21766169154228857,
+    "late_noncritical": 0.2607570365577483,
+    "cpm_reproduces_baseline_1pct": 0.8,
+    "projects_parsed": 115
+  },
+  "benchmark": {
+    "summary": {
+      "GBRT": {
+        "R2": {
+          "mean": -0.14334366493008605,
+          "sd": 0.8620040758265911
+        },
+        "MAE_log": {
+          "mean": 0.313038782733704,
+          "sd": 0.10695688529458626
+        },
+        "MAE_days": {
+          "mean": 6.236664145210927,
+          "sd": 4.371648127353875
+        },
+        "AUC_late": {
+          "mean": 0.6141877659085981,
+          "sd": 0.08908116616210873
+        },
+        "spearman_within": {
+          "mean": 0.14117077147958923,
+          "sd": 0.07594696579812536
+        }
+      },
+      "Planned (no delay)": {
+        "R2": {
+          "mean": -0.055775583144400974,
+          "sd": 0.03964276452106254
+        },
+        "MAE_log": {
+          "mean": 0.273009846898793,
+          "sd": 0.13437320321545568
+        },
+        "MAE_days": {
+          "mean": 5.677412039915214,
+          "sd": 4.008328821482929
+        },
+        "AUC_late": {
+          "mean": 0.5,
+          "sd": 0.0
+        },
+        "spearman_within": {
+          "mean": NaN,
+          "sd": NaN
+        }
+      },
+      "RF": {
+        "R2": {
+          "mean": -0.3225405298486515,
+          "sd": 1.788776483079225
+        },
+        "MAE_log": {
+          "mean": 0.31248483245647063,
+          "sd": 0.1225021281874796
+        },
+        "MAE_days": {
+          "mean": 8.741392847474222,
+          "sd": 15.638231718008402
+        },
+        "AUC_late": {
+          "mean": 0.6521455989078467,
+          "sd": 0.09991443237246678
+        },
+        "spearman_within": {
+          "mean": 0.15598519718262413,
+          "sd": 0.07135387973155032
+        }
+      },
+      "Reference class (mean)": {
+        "R2": {
+          "mean": -0.033465830867843535,
+          "sd": 0.046852077386754565
+        },
+        "MAE_log": {
+          "mean": 0.33756048406137146,
+          "sd": 0.11565776925493834
+        },
+        "MAE_days": {
+          "mean": 6.182955364075522,
+          "sd": 3.5031313395885366
+        },
+        "AUC_late": {
+          "mean": 0.5,
+          "sd": 0.0
+        },
+        "spearman_within": {
+          "mean": NaN,
+          "sd": NaN
+        }
+      },
+      "Reference class (sector)": {
+        "R2": {
+          "mean": -0.04303335519066275,
+          "sd": 0.056402570035840614
+        },
+        "MAE_log": {
+          "mean": 0.3328477667866136,
+          "sd": 0.11903979530603198
+        },
+        "MAE_days": {
+          "mean": 6.113681847859812,
+          "sd": 3.4597746110342418
+        },
+        "AUC_late": {
+          "mean": 0.5631155276191132,
+          "sd": 0.066104436705847
+        },
+        "spearman_within": {
+          "mean": NaN,
+          "sd": NaN
+        }
+      },
+      "Ridge": {
+        "R2": {
+          "mean": -0.14020431391138735,
+          "sd": 0.3434590335530732
+        },
+        "MAE_log": {
+          "mean": 0.37619866441047084,
+          "sd": 0.07811831371673965
+        },
+        "MAE_days": {
+          "mean": 6.317354151013528,
+          "sd": 3.4528525967864687
+        },
+        "AUC_late": {
+          "mean": 0.5736508472762164,
+          "sd": 0.09001813513986641
+        },
+        "spearman_within": {
+          "mean": 0.1117226098466515,
+          "sd": 0.055526192039490906
+        }
+      }
+    },
+    "tests_vs_GBRT": [
+      {
+        "vs": "Planned (no delay)",
+        "dR2": -0.08756808178568512,
+        "p_R2": 0.8575733686180861,
+        "dMAE_days": -0.5592521052957127,
+        "p_MAE": 0.41676647380533144,
+        "p_R2_holm": 1.0,
+        "p_MAE_holm": 1.0
+      },
+      {
+        "vs": "Reference class (mean)",
+        "dR2": -0.10987783406224254,
+        "p_R2": 0.8256647757420129,
+        "dMAE_days": -0.053708781135403456,
+        "p_MAE": 0.9505234945218408,
+        "p_R2_holm": 1.0,
+        "p_MAE_holm": 1.0
+      },
+      {
+        "vs": "Reference class (sector)",
+        "dR2": -0.10031030973942331,
+        "p_R2": 0.8432121403628612,
+        "dMAE_days": -0.12298229735111331,
+        "p_MAE": 0.8969731691112403,
+        "p_R2_holm": 1.0,
+        "p_MAE_holm": 1.0
+      },
+      {
+        "vs": "Ridge",
+        "dR2": -0.0031393510186987256,
+        "p_R2": 0.9951076592006883,
+        "dMAE_days": 0.08069000580260095,
+        "p_MAE": 0.9269218128098066,
+        "p_R2_holm": 1.0,
+        "p_MAE_holm": 1.0
+      },
+      {
+        "vs": "RF",
+        "dR2": 0.17919686491856546,
+        "p_R2": 0.7376432742793553,
+        "dMAE_days": 2.504728702263296,
+        "p_MAE": 0.7460967737331817,
+        "p_R2_holm": 1.0,
+        "p_MAE_holm": 1.0
+      }
+    ]
+  },
+  "shap": {
+    "top": [
+      {
+        "feature": "log_proj_duration",
+        "mean_abs": 0.14958588361615868,
+        "rho": 0.464411803958425
+      },
+      {
+        "feature": "log_planned_d",
+        "mean_abs": 0.07237478557270693,
+        "rho": -0.9386739959089757
+      },
+      {
+        "feature": "float_to_duration",
+        "mean_abs": 0.05745467726807382,
+        "rho": 0.3766406150166622
+      },
+      {
+        "feature": "log_cost",
+        "mean_abs": 0.0471530340008647,
+        "rho": -0.715210379001722
+      },
+      {
+        "feature": "log_siblings",
+        "mean_abs": 0.041640500646672,
+        "rho": 0.6657908421684807
+      },
+      {
+        "feature": "log_cost_per_day",
+        "mean_abs": 0.03553594678967852,
+        "rho": 0.7537925032739189
+      },
+      {
+        "feature": "proj_SP",
+        "mean_abs": 0.02645120582025521,
+        "rho": 0.10385915596395887
+      },
+      {
+        "feature": "risk_spread",
+        "mean_abs": 0.02041434156631981,
+        "rho": 6.940865476570466e-05
+      },
+      {
+        "feature": "log_proj_activities",
+        "mean_abs": 0.01834512842469813,
+        "rho": -0.5208101017893599
+      },
+      {
+        "feature": "n_pred",
+        "mean_abs": 0.016394473656505985,
+        "rho": -0.19784823304664187
+      },
+      {
+        "feature": "proj_share_nonFS",
+        "mean_abs": 0.015658258628060997,
+        "rho": -0.7739066267796837
+      },
+      {
+        "feature": "rel_pos",
+        "mean_abs": 0.01370260389174896,
+        "rho": -0.6684519585006895
+      }
+    ],
+    "share_top5": 0.6376069162824854
+  },
+  "risk": {
+    "true_exceed": 452,
+    "share_true_exceed": 0.05802310654685494,
+    "counts": {
+      "LOW": 5120,
+      "MEDIUM": 1401,
+      "HIGH": 1269
+    },
+    "GBRT_HIGH": {
+      "flagged": 1269,
+      "precision": 0.2127659574468085,
+      "recall": 0.5973451327433629,
+      "F1": 0.31377106333527016
+    },
+    "GBRT_HIGH_or_MEDIUM": {
+      "flagged": 2670,
+      "precision": 0.16292134831460675,
+      "recall": 0.9623893805309734,
+      "F1": 0.2786675208199872
+    },
+    "critical_only": {
+      "flagged": 1608,
+      "precision": 0.21952736318407962,
+      "recall": 0.7809734513274337,
+      "F1": 0.3427184466019418
+    },
+    "refclass_HIGH": {
+      "flagged": 1724,
+      "precision": 0.21809744779582366,
+      "recall": 0.831858407079646,
+      "F1": 0.3455882352941176
+    },
+    "coverage_90": 0.8962772785622594
+  },
+  "projects": {
+    "n": 87,
+    "MAE_rel": {
+      "planned": 0.16385684030691394,
+      "refclass": 0.16686540236662387,
+      "gbrt": 0.21243631651368367,
+      "oracle": 0.13011892169719044
+    },
+    "median_actual_overrun_rel": 0.05387205387205387,
+    "share_projects_late": 0.6666666666666666,
+    "corr_gbrt_actual": 0.010299683471506962,
+    "wilcoxon_vs_gbrt": {
+      "planned": {
+        "mean_abs_err_diff": -0.04857947620676971,
+        "wilcoxon_p": 0.058630987923045344
+      },
+      "refclass": {
+        "mean_abs_err_diff": -0.045570914147059785,
+        "wilcoxon_p": 0.9948464911668318
+      }
+    }
+  }
+}

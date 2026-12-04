@@ -1,0 +1,30 @@
+\begin{table}[h]
+\centering
+\caption{(a) Ensemble strategies with an identical base-learner set (RF, GBRT, RBF-SVR, MLP) compared with the single GBRT; brackets: Holm-adjusted $p$ of the corrected resampled $t$-test against GBRT. (b) A single native multi-output Random Forest (joint) versus four independent Random Forests with identical hyper-parameters. Test $R^2$, mean $\pm$ SD over 15 outer folds.}
+\label{tab:ensembles}
+\footnotesize
+\begin{tabular}{lcccc}
+\multicolumn{5}{l}{(a) Ensembles} \\
+\toprule
+Target & GBRT & Stacking & Blending & Voting \\
+\midrule
+Weather & 0.743 $\pm$ 0.048 & 0.739 $\pm$ 0.056 (0.781) & 0.714 $\pm$ 0.063 (0.314) & 0.637 $\pm$ 0.054 (0.002) \\
+Labour & 0.663 $\pm$ 0.084 & 0.673 $\pm$ 0.084 (0.418) & 0.604 $\pm$ 0.100 (0.084) & 0.611 $\pm$ 0.065 (0.324) \\
+Material & 0.743 $\pm$ 0.044 & 0.733 $\pm$ 0.055 (1.000) & 0.732 $\pm$ 0.046 (1.000) & 0.744 $\pm$ 0.030 (1.000) \\
+Design & 0.662 $\pm$ 0.050 & 0.667 $\pm$ 0.060 (0.747) & 0.631 $\pm$ 0.057 (0.621) & 0.646 $\pm$ 0.054 (0.747) \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.6em}
+\begin{tabular}{lcccc}
+\multicolumn{5}{l}{(b) Joint versus independent modelling} \\
+\toprule
+Target & Independent RF & Joint RF & $\Delta R^2$ (joint$-$indep.) & $p$ \\
+\midrule
+Weather & 0.670 $\pm$ 0.054 & 0.438 $\pm$ 0.070 & -0.232 & $<$0.001 \\
+Labour & 0.587 $\pm$ 0.083 & 0.471 $\pm$ 0.082 & -0.115 & 0.004 \\
+Material & 0.719 $\pm$ 0.038 & 0.658 $\pm$ 0.031 & -0.062 & $<$0.001 \\
+Design & 0.654 $\pm$ 0.042 & 0.541 $\pm$ 0.059 & -0.114 & 0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}

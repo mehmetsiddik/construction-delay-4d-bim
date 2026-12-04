@@ -1,0 +1,19 @@
+\begin{table}[h]
+\centering
+\caption{DSLIB, prediction at a status date (25\% and 50\% of the planned duration) for activities not yet finished, and the resulting project finish forecast after propagation through the baseline network. Activity-level $R^2$ (log ratio) and AUC (late) are means over 15 grouped folds; ``Finish error'' is the mean absolute difference between forecast and actual finish as a percentage of the planned duration. The oracle propagates the actual durations of the remaining activities and shows the error caused by deviations other than durations (e.g.\ start times and sequencing).}
+\label{tab:realdynamic}
+\footnotesize
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Status at 25\%} & \multicolumn{3}{c}{Status at 50\%} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & $R^2$ & AUC & Finish error (\%) & $R^2$ & AUC & Finish error (\%) \\
+\midrule
+Planned durations & -0.06 & 0.50 & 14.3 & -0.06 & 0.50 & 12.9 \\
+Reference class & -0.04 & 0.50 & 15.0 & -0.04 & 0.50 & 13.6 \\
+Project-to-date ratio & 0.18 & 0.65 & 13.4 & 0.19 & 0.70 & 13.4 \\
+GBRT (static + to-date) & 0.10 & 0.64 & 16.6 & -0.02 & 0.65 & 16.2 \\
+Oracle (actual durations) & -- & -- & 11.1 & -- & -- & 10.2 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,39 @@
+\begin{table}[h]
+\centering
+\caption{Nested, repeated cross-validation results (5 folds $\times$ 3 repeats; inner 3-fold grid search). Values are means over the 15 outer test folds. The last column gives the difference in $R^2$ between GBRT and the model in the row (positive = GBRT better) and, in brackets, the Holm-adjusted $p$-value of the corrected resampled $t$-test. The best mean $R^2$ per target is in bold.}
+\label{tab:benchmark}
+\footnotesize
+\begin{tabular}{llcccc}
+\toprule
+Target & Model & $R^2$ (mean $\pm$ SD) & RMSE (d) & MAE (d) & $\Delta R^2$ GBRT$-$model ($p_{\mathrm{Holm}}$) \\
+\midrule
+\multirow{6}{*}{Weather} & RBF-SVR & 0.451 $\pm$ 0.077 & 1.26 & 0.97 & +0.291 ($<$0.001) \\
+ & Linear SVR & 0.454 $\pm$ 0.096 & 1.25 & 0.98 & +0.289 ($<$0.001) \\
+ & MLP & 0.407 $\pm$ 0.195 & 1.29 & 0.99 & +0.336 (0.028) \\
+ & DT & 0.572 $\pm$ 0.138 & 1.09 & 0.77 & +0.171 (0.028) \\
+ & RF & 0.728 $\pm$ 0.047 & 0.88 & 0.64 & +0.015 (0.189) \\
+ & GBRT & \textbf{0.743 $\pm$ 0.048} & 0.86 & 0.62 & -- \\
+\midrule
+\multirow{6}{*}{Labour} & RBF-SVR & 0.506 $\pm$ 0.066 & 1.28 & 0.99 & +0.158 (0.013) \\
+ & Linear SVR & 0.458 $\pm$ 0.080 & 1.33 & 1.05 & +0.205 (0.006) \\
+ & MLP & 0.384 $\pm$ 0.260 & 1.41 & 1.07 & +0.280 (0.107) \\
+ & DT & 0.421 $\pm$ 0.154 & 1.37 & 0.95 & +0.242 (0.008) \\
+ & RF & 0.605 $\pm$ 0.091 & 1.14 & 0.84 & +0.059 (0.028) \\
+ & GBRT & \textbf{0.663 $\pm$ 0.084} & 1.05 & 0.77 & -- \\
+\midrule
+\multirow{6}{*}{Material} & RBF-SVR & 0.690 $\pm$ 0.037 & 1.17 & 0.95 & +0.052 (0.075) \\
+ & Linear SVR & 0.688 $\pm$ 0.040 & 1.17 & 0.96 & +0.055 (0.154) \\
+ & MLP & 0.703 $\pm$ 0.059 & 1.14 & 0.91 & +0.040 (0.470) \\
+ & DT & 0.700 $\pm$ 0.073 & 1.14 & 0.90 & +0.043 (0.299) \\
+ & RF & \textbf{0.752 $\pm$ 0.045} & 1.04 & 0.83 & -0.009 (0.470) \\
+ & GBRT & 0.743 $\pm$ 0.044 & 1.06 & 0.85 & -- \\
+\midrule
+\multirow{6}{*}{Design} & RBF-SVR & 0.622 $\pm$ 0.056 & 1.25 & 0.99 & +0.040 (0.408) \\
+ & Linear SVR & 0.624 $\pm$ 0.052 & 1.25 & 0.99 & +0.039 (0.358) \\
+ & MLP & 0.511 $\pm$ 0.250 & 1.37 & 1.10 & +0.151 (0.853) \\
+ & DT & 0.637 $\pm$ 0.070 & 1.21 & 0.94 & +0.025 (0.853) \\
+ & RF & \textbf{0.673 $\pm$ 0.057} & 1.16 & 0.90 & -0.011 (0.853) \\
+ & GBRT & 0.662 $\pm$ 0.050 & 1.18 & 0.92 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
